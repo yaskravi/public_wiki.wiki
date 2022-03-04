@@ -14,7 +14,7 @@ On Windows machine run cmd as administrator
 2. Update the OS
 ```
 # sudo apt-get update
-# sudo apt-get upgrade
+# sudo apt-get upgrade -y
 ```
 
 # 3. Install docker and launch bombardie
