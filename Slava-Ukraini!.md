@@ -43,7 +43,7 @@ Or
 docker run --rm -it --pull always ghcr.io/arriven/db1000n
 ```
 
-### 5. Or launch bombardie container. This approach is more straightforward so it better is to use a more sophisticated 1000needles attack.
+### 5. Or launch bombardie container. This approach is more straightforward so it is better to use a more sophisticated previous 1000needles attack.
 
 Запускаем столько инстансов докера, сколько потянет ваша машина в клауде. Рассчитывайте количество инстансов докера также исходя из ширина сетевого канала.  
 Команда на запуск бомбардье:  
