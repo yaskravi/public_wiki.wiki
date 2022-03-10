@@ -33,6 +33,20 @@ $ sudo apt-get update
 $ sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 ## 4. Install and launch VPN
+### Free by request or promo code
+
+- <https://clearvpn.com/> with the promo code `SAVEUKRAINE` or just click <https://my.clearvpn.com/promo/redeem?code=SAVEUKRAINE> you would get 1 year of subscription
+- NordVPN: You need to fill out form <https://nordvpn.org/emergency-vpn/>
+- <https://windscribe.com/> with promo code `ПИЗДЕЦ` you would get 30gb
+- <https://www.hotspotshield.com/blog/privacy-security-for-ukraine>
+- <https://www.vpnunlimited.com/stop-russian-aggression>
+- F-Secure FREEDOME VPN - <https://onlineshop.f-secure.com/789/purl-free-freedome-for-ukraine>
+
+### Free
+
+- <https://protonvpn.com/>
+- <https://www.f-secure.com/>
+- <https://www.urban-vpn.com/>
 
 ## 5. Launch attack application
 Launch 1000 needles advanced attack container. It is required to use VPN, 
