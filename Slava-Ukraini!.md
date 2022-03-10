@@ -7,7 +7,7 @@ On Windows machine run cmd as administrator
 > wsl --install -d Ubuntu-20.04
 ```
 
-## 2. Create and adjust machine in the Yandex cloud
+## 2. Create and adjust the machine in the Yandex cloud or Digital Ocean or any other cloud
 
 1. Create Ubuntu 20.04 server on cloud.yandex.ru
 
@@ -17,8 +17,7 @@ On Windows machine run cmd as administrator
 # sudo apt-get upgrade -y
 ```
 
-# 3. Install docker and launch bombardie
-
+## 3. Install docker
 [Detailed instructions](https://docs.docker.com/engine/install/ubuntu/)
 ```
 $ sudo apt-get remove docker docker-engine docker.io containerd runc
@@ -34,7 +33,17 @@ $  echo \
 $ sudo apt-get update
 $ sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
+## 4. Launch attack application
+Launch 1000 needles advanced attack container. One docker container is enough for a virtual machine with 1 Cpu and 2 Gb of RAM. Be aware that additional costs can be charged for the network traffic from your virtual machine.  
+```
+docker run --rm -it --pull always ghcr.io/arriven/db1000n-advanced
+```
+Or
+```
+docker run --rm -it --pull always ghcr.io/arriven/db1000n
+```
 
+### 5. Or launch bombardie container. This approach is more straightforward so it better is to use a more sophisticated 1000needles attack.
 
 Запускаем столько инстансов докера, сколько потянет ваша машина в клауде. Рассчитывайте количество инстансов докера также исходя из ширина сетевого канала.  
 Команда на запуск бомбардье:  
