@@ -49,7 +49,7 @@ $ sudo apt-get install docker-ce docker-ce-cli containerd.io
 - <https://www.urban-vpn.com/>
 
 ## 5. Launch attack application
-Launch 1000 needles advanced attack container. It is required to use VPN, 
+Launch 1000 needles advanced attack container. It is required to use VPN, it is better to connect to Russia in your VPN application. It is not required to use VPN if you are in Russia or Belarus.
 ```
 docker run --rm -it --pull always ghcr.io/arriven/db1000n-advanced
 ```
