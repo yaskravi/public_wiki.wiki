@@ -13,25 +13,25 @@ On Windows machine run cmd as administrator
 
 2. Update the OS
 ```
-# sudo apt-get update
-# sudo apt-get upgrade -y
+ sudo apt-get update
+ sudo apt-get upgrade -y
 ```
 
 ## 3. Install docker
 [Detailed instructions](https://docs.docker.com/engine/install/ubuntu/)
 ```
-$ sudo apt-get remove docker docker-engine docker.io containerd runc
-$ sudo apt-get install \
+ sudo apt-get remove docker docker-engine docker.io containerd runc
+ sudo apt-get install \
     ca-certificates \
     curl \
     gnupg \
     lsb-release
-$  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
-$  echo \
+  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+  echo \
   "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu \
   $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-$ sudo apt-get update
-$ sudo apt-get install docker-ce docker-ce-cli containerd.io
+ sudo apt-get update
+ sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 ## 4. Launch attack application
 Launch 1000 needles advanced attack container. One docker container is enough for a virtual machine with 1 Cpu and 2 Gb of RAM. Be aware that additional costs can be charged for the network traffic from your virtual machine.  
